@@ -1,5 +1,8 @@
 # 📚 Smart Study Planner Using Data Structures
 
+![Data Structures](https://img.shields.io/badge/CS-Data%20Structures-0369A1?style=flat-square)
+![Algorithms](https://img.shields.io/badge/Algorithms-Scheduling-0F766E?style=flat-square)
+
 A structured academic planning project designed to help students organize coursework, prioritize deadlines, and maintain consistent study schedules using core Data Structures.
 
 ## 📌 Overview
