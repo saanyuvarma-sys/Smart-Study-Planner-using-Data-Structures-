@@ -6,7 +6,7 @@
 > *"Romanticizing my study schedule with Priority Queues so I'm calm, organized, and thriving before exams:"* ☕🌸📖
 
 <p align="center">
-  <img src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif" width="260" alt="Study planner meme" />
+  <img src="https://media.giphy.com/media/ttknk7M3d3UBEeZsii/giphy.gif" width="260" alt="Study planner meme" />
 </p>
 
 ---
