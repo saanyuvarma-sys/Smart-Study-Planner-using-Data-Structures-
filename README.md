@@ -1,15 +1,23 @@
 # 📚 Smart Study Planner Using Data Structures
 
-**A student task and study organizer designed around efficient Data Structures.**
+![Data Structures](https://img.shields.io/badge/CS-Data%20Structures-6366F1?style=for-the-badge)
+![Productivity](https://img.shields.io/badge/Focus-Study%20Planner-10B981?style=for-the-badge)
+
+> *"Organizing my study schedule with Priority Queues so I actually finish before exam night:"* 🧠📅
+
+<p align="center">
+  <img src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif" width="320" alt="Studying hard meme" />
+</p>
 
 ---
 
-## 🚀 Overview
+## 🚀 Detailed Project Overview
 
-This repository is dedicated to building a **Smart Study Planner** that helps students organize subjects, prioritize deadlines, and build consistent study habits using core Data Structures concepts (such as queues, priority queues, linked lists, and trees).
+**Smart Study Planner Using Data Structures** is an academic productivity project designed to help students organize subjects, manage upcoming deadlines, and build consistent daily study habits using core Computer Science **Data Structures**.
 
-## 🎯 Planned Capabilities
+## 🧠 Data Structures & Design Goals
 
-- 🗓️ Task & deadline scheduling
-- ⚡ Priority-based study queue management
-- 📈 Consistency and habit tracking
+- ⚡ **Priority Queues / Heaps** — Automatically surface the most urgent assignments and exam topics first.
+- 📋 **Linked Lists / Dynamic Arrays** — Maintain flexible daily task lists and study blocks.
+- 🗂️ **Hash Maps / Trees** — Fast subject-wise lookup and progress tracking.
+- 📈 **Habit Consistency** — Encourages steady daily progress instead of last-minute cramming.
