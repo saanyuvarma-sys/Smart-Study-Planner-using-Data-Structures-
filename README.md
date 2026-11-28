@@ -6,7 +6,7 @@
 > *"Organizing my study schedule with Priority Queues so I actually finish before exam night:"* 🧠📅
 
 <p align="center">
-  <img src="https://media.giphy.com/media/citBl9yPwnUOs/giphy.gif" width="320" alt="Studying hard meme" />
+  <img src="https://api.memegen.link/images/galaxy/Cramming_the_night_before/Priority_Queue_Study_Planner.png" width="320" alt="Studying hard meme" />
 </p>
 
 ---
